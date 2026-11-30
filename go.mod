@@ -8,7 +8,7 @@ require (
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 	github.com/rs/zerolog v1.35.1
 	k8s.io/api v0.37.2
-	k8s.io/apimachinery v0.37.2
+	k8s.io/apimachinery v0.37.3
 	k8s.io/client-go v0.37.2
 	resty.dev/v3 v3.0.0-rc.4
 	sigs.k8s.io/yaml v1.6.0
